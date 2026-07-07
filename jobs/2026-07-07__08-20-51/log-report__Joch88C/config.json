@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "log-report__Joch88C",
+    "trials_dir": "jobs/2026-07-07__08-20-51",
+    "environment": {
+        "type": "docker",
+        "force_build": true
+    },
+    "job_id": "d6c33b8f-c26d-4a34-9062-232f325712cf"
+}

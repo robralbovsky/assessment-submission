@@ -1,0 +1,8 @@
+ERROR: usage: pytest [options] [file_or_dir] [file_or_dir] [...]
+pytest: error: unrecognized arguments: --json-report --json-report-file=/logs/verifier/ctrf.json
+  inifile: None
+  rootdir: /app
+
+/tests/test.sh: line 17: import: command not found
+/tests/test.sh: line 18: syntax error near unexpected token `('
+/tests/test.sh: line 18: `with open('/app/report.json', 'w') as f:'
